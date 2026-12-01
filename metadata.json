@@ -1,0 +1,6 @@
+{
+  "name": "PAMSEE - Hyperlocal Campus Marketplace Unpam",
+  "description": "Platform marketplace hyperlocal civitas academica Universitas Pamulang dengan sistem escrow payment aman dan COD bebas ongkir di lingkungan kampus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
